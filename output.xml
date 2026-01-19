@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.11 on darwin)" generated="2026-01-17T00:49:39.686277" rpa="false" schemaversion="5">
+<suite id="s1" name="Demo1" source="/Users/sarika/PycharmProjects/PythonProjectRobotFramework/demo1.robot">
+<test id="s1-t1" name="Verify login" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-17T00:49:39.836252" level="INFO">Opening browser 'chrome' to base url 'https://demo.nopcommerce.com/'.</msg>
+<arg>https://demo.nopcommerce.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-17T00:49:39.836087" elapsed="4.986069"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-17T00:49:44.822652" elapsed="0.138695"/>
+</kw>
+<status status="PASS" start="2026-01-17T00:49:39.835421" elapsed="5.126225"/>
+</test>
+<status status="PASS" start="2026-01-17T00:49:39.687078" elapsed="5.275157"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Demo1" id="s1" pass="1" fail="0" skip="0">Demo1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
